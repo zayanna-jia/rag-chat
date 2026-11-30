@@ -1,0 +1,6 @@
+topic,size,keywords,keywords_only,a1_overlap,a2_tfidf,a3_largest_sub,a4_diverse_sub,label_words_ok
+0,758,"school, album, american, film, born, built, new, founded, university, high","American People, Media and Institutions",Secondary and High Schools,High Schools and Historic Buildings,Music Album Releases,"Schools, Buildings and Biographies",True
+1,104,"species, family, native, genus, plant, growing, leaves, endemic, moth, perennial",Plant and Moth Species,Native Plant Species,Plant and Animal Species,Plant and Animal Species,Plant and Animal Species,True
+2,47,"district, census, population, iran, rural, province, village, 2006, families, county",Iranian Village Census Data,Rural Villages of Iran,Iranian Village Census Data,Iranian Village Census Data,Village Census Populations,True
+3,47,"river, lake, mountain, tributary, flowing, creek, flows, near, region, park","Rivers, Lakes and Mountains",Rivers and Tributaries,"Rivers, Lakes and Mountains","Rivers, Lakes and Mountains","Rivers, Lakes and Mountains",True
+4,36,"gmina, voivodeship, poland, km, village, county, people, lying, east, northwest",Villages in Polish Gminas,Villages in Poland,Polish Villages by Gmina,Polish Villages and Gminas,Villages in Polish Gminas,True
